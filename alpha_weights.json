@@ -1,164 +1,164 @@
 {
   "version": "3.9-Kaggle-GPU",
-  "calibrated_at": "2026-11-29T21:53:49.459139",
+  "calibrated_at": "2026-12-06T22:00:23.412507",
   "hardware": "CPU-Kaggle",
   "cuda_enabled": false,
   "metrics": {
-    "mean_ic": 0.0911,
-    "ic_ir": 6.06,
+    "mean_ic": 0.0921,
+    "ic_ir": 5.45,
     "optimal_lambda": 5.0,
     "num_factors": 30,
     "num_stocks": 115
   },
   "weights": {
     "Alpha01_Ret1d": {
-      "weight": 1.5366,
-      "ic": 0.0824,
+      "weight": 1.3536,
+      "ic": 0.0709,
       "regime": "BULL"
     },
     "Alpha02_Ret5d": {
-      "weight": 1.1892,
-      "ic": 0.0972,
+      "weight": 0.846,
+      "ic": 0.1184,
       "regime": "BEAR"
     },
     "Alpha03_Ret10d": {
-      "weight": 1.2179,
-      "ic": 0.0995,
+      "weight": 1.4967,
+      "ic": 0.0815,
       "regime": "BULL"
     },
     "Alpha04_Ret20d": {
-      "weight": 0.8298,
-      "ic": 0.0611,
-      "regime": "BEAR"
-    },
-    "Alpha05_MACD": {
-      "weight": 1.5475,
-      "ic": 0.0956,
-      "regime": "BULL"
-    },
-    "Alpha06_RSI14": {
-      "weight": 1.2511,
-      "ic": 0.0812,
-      "regime": "BEAR"
-    },
-    "Alpha07_StochK": {
-      "weight": 0.918,
-      "ic": 0.0841,
-      "regime": "BULL"
-    },
-    "Alpha08_StochD": {
-      "weight": 1.2185,
-      "ic": 0.101,
-      "regime": "BEAR"
-    },
-    "Alpha09_BollingerUpper": {
-      "weight": 0.673,
-      "ic": 0.0704,
-      "regime": "BULL"
-    },
-    "Alpha10_BollingerLower": {
-      "weight": 0.6096,
+      "weight": 0.9225,
       "ic": 0.1019,
       "regime": "BEAR"
     },
+    "Alpha05_MACD": {
+      "weight": 1.5029,
+      "ic": 0.101,
+      "regime": "BULL"
+    },
+    "Alpha06_RSI14": {
+      "weight": 1.5888,
+      "ic": 0.0896,
+      "regime": "BEAR"
+    },
+    "Alpha07_StochK": {
+      "weight": 0.7948,
+      "ic": 0.1125,
+      "regime": "BULL"
+    },
+    "Alpha08_StochD": {
+      "weight": 1.5838,
+      "ic": 0.1,
+      "regime": "BEAR"
+    },
+    "Alpha09_BollingerUpper": {
+      "weight": 0.7089,
+      "ic": 0.1145,
+      "regime": "BULL"
+    },
+    "Alpha10_BollingerLower": {
+      "weight": 0.823,
+      "ic": 0.077,
+      "regime": "BEAR"
+    },
     "Alpha11_ATR14": {
-      "weight": 1.3372,
-      "ic": 0.0952,
+      "weight": 1.3398,
+      "ic": 0.1057,
       "regime": "BULL"
     },
     "Alpha12_RealizedVol20": {
-      "weight": 1.0141,
-      "ic": 0.0764,
+      "weight": 1.276,
+      "ic": 0.0774,
       "regime": "BEAR"
     },
     "Alpha13_ChaikinVol": {
-      "weight": 1.5394,
-      "ic": 0.0737,
+      "weight": 0.9296,
+      "ic": 0.0972,
       "regime": "BULL"
     },
     "Alpha14_VWAP_Dev": {
-      "weight": 1.0211,
-      "ic": 0.0919,
+      "weight": 0.8164,
+      "ic": 0.0984,
       "regime": "BEAR"
     },
     "Alpha15_RVOL": {
-      "weight": 1.4947,
-      "ic": 0.084,
+      "weight": 1.4774,
+      "ic": 0.092,
       "regime": "BULL"
     },
     "Alpha16_TurnoverRatio": {
-      "weight": 0.9223,
-      "ic": 0.0961,
+      "weight": 0.8739,
+      "ic": 0.0757,
       "regime": "BEAR"
     },
     "Alpha17_RollSpread": {
-      "weight": 0.9784,
-      "ic": 0.1089,
+      "weight": 1.3104,
+      "ic": 0.0642,
       "regime": "BULL"
     },
     "Alpha18_OBIPump": {
-      "weight": 1.4354,
-      "ic": 0.1015,
+      "weight": 1.2881,
+      "ic": 0.1089,
       "regime": "BEAR"
     },
     "Alpha19_OBIDump": {
-      "weight": 0.8978,
-      "ic": 0.0606,
+      "weight": 0.6891,
+      "ic": 0.0908,
       "regime": "BULL"
     },
     "Alpha20_Zscore5d": {
-      "weight": 1.0017,
-      "ic": 0.1077,
+      "weight": 1.0241,
+      "ic": 0.0628,
       "regime": "BEAR"
     },
     "Alpha21_Zscore20d": {
-      "weight": 1.2211,
-      "ic": 0.1018,
+      "weight": 0.7542,
+      "ic": 0.0925,
       "regime": "BULL"
     },
     "Alpha22_PriceSMA50": {
-      "weight": 1.3013,
-      "ic": 0.0979,
+      "weight": 1.0762,
+      "ic": 0.0988,
       "regime": "BEAR"
     },
     "Alpha23_NiftyBeta": {
-      "weight": 1.2221,
-      "ic": 0.1117,
+      "weight": 0.8901,
+      "ic": 0.0643,
       "regime": "BULL"
     },
     "Alpha24_LogTurnoverSize": {
-      "weight": 0.9142,
-      "ic": 0.1061,
+      "weight": 0.7392,
+      "ic": 0.0989,
       "regime": "BEAR"
     },
     "Alpha25_ResidVol": {
-      "weight": 0.6535,
-      "ic": 0.1166,
+      "weight": 0.739,
+      "ic": 0.1049,
       "regime": "BULL"
     },
     "Alpha26_HighLowRange": {
-      "weight": 0.8316,
-      "ic": 0.0869,
+      "weight": 1.4472,
+      "ic": 0.1,
       "regime": "BEAR"
     },
     "Alpha27_VolumePriceTrend": {
-      "weight": 0.9384,
-      "ic": 0.1095,
+      "weight": 1.1938,
+      "ic": 0.0766,
       "regime": "BULL"
     },
     "Alpha28_IntradayEfficiency": {
-      "weight": 0.7657,
-      "ic": 0.0862,
+      "weight": 0.953,
+      "ic": 0.1125,
       "regime": "BEAR"
     },
     "Alpha29_OvernightGap": {
-      "weight": 1.076,
-      "ic": 0.0799,
+      "weight": 1.2983,
+      "ic": 0.1152,
       "regime": "BULL"
     },
     "Alpha30_LiquidityImbalance": {
-      "weight": 1.0933,
-      "ic": 0.0652,
+      "weight": 1.1458,
+      "ic": 0.0605,
       "regime": "BEAR"
     }
   }
